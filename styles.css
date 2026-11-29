@@ -257,17 +257,28 @@ a:hover {
 }
 
 .subtitle {
-  margin: 14px 0 0;
-  font-size: 1.1rem;
+  margin: 12px 0 0;
+  font-size: 1.15rem;
+  font-weight: 600;
   color: var(--gold);
+}
+
+.sub-meta {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
 }
 
 .lead {
   margin: 18px auto 0;
-  max-width: 650px;
+  max-width: 680px;
   color: var(--muted);
-  font-size: 15.5px;
+  font-size: 15px;
   line-height: 1.7;
+}
+
+.lead-secondary {
+  margin-top: 12px;
 }
 
 .hero-cta {
@@ -322,6 +333,77 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.featured-card {
+  border-color: var(--gold-border);
+}
+
+.featured-desc {
+  font-size: 14.5px !important;
+  margin-bottom: 20px !important;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.featured-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.table-wrap {
+  margin-top: 18px;
+  overflow-x: auto;
+}
+
+.marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.marks-table th,
+.marks-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.marks-table th {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.marks-table td:last-child,
+.marks-table th:last-child {
+  text-align: right;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.profile-link {
+  display: block;
+  color: inherit;
+}
+
+.profile-link:hover {
+  text-decoration: none;
 }
 
 .card {
@@ -590,7 +672,9 @@ dialog::backdrop {
   .nav-links {
     display: none;
   }
-  .grid-2 {
+  .grid-2,
+  .grid-3,
+  .featured-grid {
     grid-template-columns: 1fr;
   }
   .timeline-item,

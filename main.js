@@ -42,7 +42,7 @@
 
   // 2. Privacy-first CV Request <dialog> + closedby="any" fallback for Safari
   const cvDialog = document.getElementById('cvDialog');
-  for (const id of ['requestCvNav', 'requestCvHero', 'requestCvContact']) {
+  for (const id of ['requestCvNav', 'requestCvHero', 'requestCvContact', 'requestDissertationBtn']) {
     const btn = document.getElementById(id);
     if (btn) btn.addEventListener('click', () => cvDialog.showModal());
   }
