@@ -18,10 +18,12 @@
   <meta property="og:description" content="BSc Computer Science (First Class Honours) · Cybersecurity, Explainable AI (XAI), and ML-based malware detection." />
   <script>
     if (location.hostname.endsWith('.pages.dev')) {
-      location.replace('https://sudarshangautam.com.np' + location.pathname + location.search + location.hash);
+      location.replace('https://sudarshangautam.com.np/');
+    } else if (location.pathname.startsWith('/cgi-sys/')) {
+      history.replaceState(null, '', '/');
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="/styles.css?v=8" />
 </head>
 <body>
   <!-- Full-page Starlight Gold Spider-Web, Crawling Spider & Waves Canvas -->
@@ -57,7 +59,7 @@
     <section class="hero">
       <div class="container hero-content">
         <div class="avatar-ring">
-          <img src="assets/profile.jpg" alt="Sudarshan Gautam" width="132" height="132" />
+          <img src="/assets/profile.jpg" alt="Sudarshan Gautam" width="132" height="132" />
         </div>
 
         <p class="whoami"><code>$ whoami</code></p>
@@ -428,6 +430,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=7"></script>
+  <script src="/main.js?v=8"></script>
 </body>
 </html>
