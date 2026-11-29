@@ -40,26 +40,7 @@
   });
   updateThemeLabel();
 
-  // 2. Privacy-first CV Request <dialog> + closedby="any" fallback for Safari
-  const cvDialog = document.getElementById('cvDialog');
-  for (const id of ['requestCvNav', 'requestCvHero', 'requestCvContact', 'requestDissertationBtn']) {
-    const btn = document.getElementById(id);
-    if (btn) btn.addEventListener('click', () => cvDialog.showModal());
-  }
-
-  if (!('closedBy' in HTMLDialogElement.prototype)) {
-    const outside = (e, dialog) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    let pressedOutside = false;
-    cvDialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, cvDialog); });
-    cvDialog.addEventListener('pointerup', (e) => {
-      if (pressedOutside && outside(e, cvDialog)) cvDialog.close();
-    });
-  }
-
-  // 3. Copy email helper
+  // 2. Copy email helper
   const copyBtn = document.getElementById('copyEmailBtn');
   const copyStatus = document.getElementById('copyStatus');
   copyBtn.addEventListener('click', async () => {
