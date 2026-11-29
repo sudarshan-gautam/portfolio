@@ -9,11 +9,15 @@
       document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
     } catch (_) {}
   </script>
-  <title>Sudarshan Gautam — Cyber Security &amp; AI Research Portfolio</title>
-  <meta name="description" content="Sudarshan Gautam — Computer Science (Cyber Security) graduate and aspiring MRes / PhD researcher in Explainable AI, Malware Detection, and Privacy-Preserving Systems." />
+  <title>Sudarshan Gautam — Cyber Security &amp; Computer Science Portfolio</title>
+  <meta name="description" content="Sudarshan Gautam — BSc (Hons) Computer Science (Cyber Security) at St Mary's University, London. Cybersecurity auditing, risk analysis, security automation, and Explainable AI." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Full-page Starlight Gold Spider-Web, Crawling Spider & Waves Canvas -->
+  <canvas id="spiderCanvas" class="spider-canvas" aria-hidden="true"></canvas>
+  <button id="motionToggle" class="motion-btn" type="button">Pause web</button>
+
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="Sudarshan Gautam home">
@@ -22,11 +26,12 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#software">Software</a>
+        <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -40,28 +45,22 @@
   </header>
 
   <main id="top">
-    <!-- Hero with Starlight Gold Web & Crawling Spider Canvas -->
+    <!-- Hero -->
     <section class="hero">
-      <canvas id="spiderCanvas" class="spider-canvas" aria-hidden="true"></canvas>
-      <div class="hero-vignette" aria-hidden="true"></div>
-
-      <button id="motionToggle" class="motion-btn" type="button">Pause web</button>
-
       <div class="container hero-content">
-        <div class="hero-badge">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span>Seeking MRes / PhD Supervision · 2026/27</span>
+        <div class="avatar-ring">
+          <img src="assets/profile.jpg" alt="Sudarshan Gautam" width="132" height="132" />
         </div>
 
         <p class="whoami"><code>$ whoami</code></p>
         <h1>Sudarshan Gautam</h1>
         <p class="subtitle">
-          Computer Science (Cyber Security) · Aspiring <strong>MRes / PhD Researcher</strong>
+          BSc (Hons) Computer Science · Cyber Security Pathway · London, UK
         </p>
         <p class="lead">
-          I research explainable machine learning for malware detection, histopathology XAI benchmarks,
-          and privacy-first local software. Seeking MRes or PhD supervision in
-          <strong>adversarial ML</strong>, <strong>security &amp; privacy</strong>, and <strong>trustworthy AI</strong>.
+          Cybersecurity student specializing in <strong>security audits</strong>, <strong>risk analysis</strong>,
+          <strong>security automation</strong>, and <strong>Explainable AI</strong> — transforming complex security
+          data into clear, actionable insights.
         </p>
 
         <div class="hero-cta">
@@ -76,174 +75,287 @@
       </div>
     </section>
 
-    <!-- Research Interests -->
-    <section id="research" class="section">
+    <!-- About & Current Focus -->
+    <section id="about" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">// 01 · Research Focus</span>
-          <h2>Research Interests</h2>
-          <p class="section-desc">Core areas I aim to investigate during MRes / PhD study.</p>
+          <span class="section-kicker">// 01 · Profile</span>
+          <h2>About Me</h2>
         </div>
 
         <div class="grid-2">
           <article class="card">
-            <div class="card-tag">Security × ML</div>
-            <h3>Explainable &amp; Reliable Malware Detection</h3>
-            <p>Designing interpretable static and behavioral malware classifiers (e.g., EMBER2024 PDF subsets) with calibrated confidence and resilience against evasion.</p>
+            <div class="card-tag">Background</div>
+            <h3>Cybersecurity &amp; Risk Analysis</h3>
+            <p>
+              Hello! I'm <strong>Sudarshan Gautam</strong>, a cybersecurity student based in London, UK, originally from Nepal.
+              I specialize in cybersecurity audits and risk analysis — transforming complex security data into clear,
+              actionable insights, dashboards, and compliance reports across <strong>ISO 27001</strong>, <strong>NIST</strong>,
+              and <strong>GDPR</strong>.
+            </p>
           </article>
           <article class="card">
-            <div class="card-tag">Trustworthy AI</div>
-            <h3>Explainable AI (XAI) Benchmarking</h3>
-            <p>Evaluating saliency and attribution faithfulness in high-stakes domains, including medical histopathology benchmarks with pre-computed XAI annotations.</p>
-          </article>
-          <article class="card">
-            <div class="card-tag">Privacy Engineering</div>
-            <h3>Local-First &amp; Privacy-Preserving Systems</h3>
-            <p>Replacing cloud-dependent document and security workflows with zero-telemetry, on-device computation that keeps sensitive user data local.</p>
-          </article>
-          <article class="card">
-            <div class="card-tag">Threat Defense</div>
-            <h3>SOC Automation &amp; Threat Intelligence</h3>
-            <p>Bridging SIEM telemetry, SOAR playbooks, and LLM-assisted triage to reduce analyst fatigue while preserving auditability.</p>
+            <div class="card-tag">Now · 2026</div>
+            <h3>Final-Year Thesis &amp; Active Research</h3>
+            <p>
+              Currently completing my final year at <strong>St Mary's University, London</strong>, focusing on my
+              cybersecurity thesis researching <strong>Advanced Persistent Threats (APTs)</strong> and explainable
+              malware detection (<code>XMalDetect</code>). Actively practicing penetration testing on Hack The Box,
+              cloud security on AWS, and building privacy-first open-source tools.
+            </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Research & Engineering Projects -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">// 02 · Selected Research &amp; Engineering</span>
-          <h2>Academic &amp; Security Projects</h2>
-          <p class="section-desc">Reproducible repositories, dissertation work, and security lab implementations.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="badge-gold">Dissertation</span>
-              <a href="https://github.com/sudarshan-gautam/XMalDetect" target="_blank" rel="noopener noreferrer">Repo ↗</a>
-            </div>
-            <h3>XMalDetect</h3>
-            <p>Explainable and reliable malware detection system using the EMBER2024 PDF subset, focusing on transparent feature attribution and confidence calibration.</p>
-            <div class="tags"><span>#Python</span><span>#XAI</span><span>#Malware</span></div>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="badge-gold">Dataset / XAI</span>
-              <a href="https://github.com/sudarshan-gautam/brca-xai" target="_blank" rel="noopener noreferrer">Repo ↗</a>
-            </div>
-            <h3>BRCA-XAI</h3>
-            <p>Breast cancer histopathology benchmark dataset with pre-computed XAI saliency annotations for reproducible explainability evaluation.</p>
-            <div class="tags"><span>#DeepLearning</span><span>#Saliency</span><span>#Benchmark</span></div>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="badge-gold">Security Labs</span>
-              <a href="https://github.com/sudarshan-gautam" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
-            <h3>SOC, SIEM &amp; XDR Series</h3>
-            <p>Hands-on defensive engineering labs spanning SIEM log correlation, SOAR automation, threat intelligence enrichment, and AI-assisted SOC triage.</p>
-            <div class="tags"><span>#SIEM</span><span>#SOAR</span><span>#XDR</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Published Software & Tools -->
-    <section id="software" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">// 03 · Published Software</span>
-          <h2>Tools &amp; Extensions</h2>
-          <p class="section-desc">Privacy-first developer and desktop software built and maintained independently.</p>
-        </div>
-
-        <div class="grid-2">
-          <article class="card">
-            <div class="project-top">
-              <span class="badge-gold">VS Code Marketplace</span>
-              <a href="https://marketplace.visualstudio.com/items?itemName=SudarshanGautam.epana-studio" target="_blank" rel="noopener noreferrer">Marketplace ↗</a>
-            </div>
-            <h3>ePana Studio</h3>
-            <p>100% local, zero-telemetry VS Code extension for viewing and annotating PDFs, Word (DOCX), Excel/CSV, Markdown, and multi-viewport HTML.</p>
-            <div class="tags"><span>#TypeScript</span><span>#VSCode</span><span>#PDF.js</span></div>
-          </article>
-
-          <article class="card">
-            <div class="project-top">
-              <span class="badge-gold">macOS Native App</span>
-              <a href="https://github.com/sudarshan-gautam/offlinedoc-studio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
-            <h3>OfflineDoc Studio</h3>
-            <p>Offline macOS utility combining PDF compression (target KB), on-device Apple Vision background removal, high-DPI PDF-to-image, and Office-to-PDF.</p>
-            <div class="tags"><span>#macOS</span><span>#Objective-C</span><span>#Electron</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
+    <!-- Technical Skills -->
     <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">// 04 · Technical Stack</span>
-          <h2>Skills &amp; Methodology</h2>
+          <span class="section-kicker">// 02 · Technical Capabilities</span>
+          <h2>Technical Skills</h2>
         </div>
 
-        <div class="grid-2">
-          <div class="card">
-            <h3>Security &amp; Defense</h3>
-            <div class="pill-wrap">
-              <span>Malware Analysis</span><span>Network Security</span><span>SIEM / SOAR</span>
-              <span>Threat Intelligence</span><span>OWASP Top 10</span><span>Digital Forensics</span>
-              <span>Privacy Engineering</span>
-            </div>
-          </div>
-          <div class="card">
-            <h3>AI, Programming &amp; Research</h3>
-            <div class="pill-wrap">
-              <span>Python</span><span>TypeScript / JS</span><span>C / Objective-C</span>
-              <span>Explainable AI (XAI)</span><span>PyTorch / scikit-learn</span><span>Experimental Design</span>
-              <span>Academic Writing</span>
-            </div>
+        <div class="card">
+          <div class="pill-wrap">
+            <span>Cybersecurity Auditing</span>
+            <span>Risk Analysis &amp; Management</span>
+            <span>Security Assessments</span>
+            <span>Penetration Testing</span>
+            <span>Web Application Security</span>
+            <span>Network Security</span>
+            <span>Cloud Security (AWS / Azure / GCP)</span>
+            <span>Incident Response</span>
+            <span>Threat Intelligence</span>
+            <span>Vulnerability Management</span>
+            <span>Compliance (ISO 27001, NIST, GDPR)</span>
+            <span>Cryptography</span>
+            <span>Security Automation (Python)</span>
+            <span>Excel Dashboarding (Security Data)</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Education & Background -->
+    <!-- Featured Projects & Published Software -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 03 · Portfolio &amp; Open Source</span>
+          <h2>Featured Projects &amp; Software</h2>
+          <p class="section-desc">Cybersecurity engineering, academic research, and published tools.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Web Security</span>
+            </div>
+            <h3>Secure Web Platform Hardening</h3>
+            <p>
+              Secure web development and hardening for platforms like WordPress with custom security plugins,
+              WAF integration, and robust data handling against common web vulnerabilities.
+            </p>
+            <div class="tags"><span>#WordPress</span><span>#WebSecurity</span><span>#WAF</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Compliance</span>
+            </div>
+            <h3>Data Security &amp; Compliance Reporting</h3>
+            <p>
+              Secure database system design with encryption, granular access controls, audit logging,
+              and custom compliance reporting aligned with GDPR requirements.
+            </p>
+            <div class="tags"><span>#DataSecurity</span><span>#Encryption</span><span>#MySQL/SQL</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Defense</span>
+            </div>
+            <h3>Security Automation &amp; Monitoring</h3>
+            <p>
+              Custom Python automation tools and monitoring scripts for continuous security observation,
+              automated threat detection, API security checks, and rapid incident response.
+            </p>
+            <div class="tags"><span>#Python</span><span>#ThreatDetection</span><span>#APISecurity</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">GRC &amp; Analytics</span>
+            </div>
+            <h3>Cybersecurity Audit &amp; Risk Dashboards</h3>
+            <p>
+              Transforming audit and risk telemetry into actionable Excel dashboards featuring pivot tables,
+              risk matrices, and heatmaps mapped to ISO 27001, NIST, and GDPR.
+            </p>
+            <div class="tags"><span>#ISO27001</span><span>#NIST</span><span>#ExcelDashboards</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Thesis / XAI</span>
+              <a href="https://github.com/sudarshan-gautam/XMalDetect" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+            <h3>XMalDetect &amp; BRCA-XAI</h3>
+            <p>
+              Explainable malware detection using the EMBER2024 PDF subset alongside reproducible XAI
+              saliency benchmarking (<a href="https://github.com/sudarshan-gautam/brca-xai" target="_blank" rel="noopener noreferrer">BRCA-XAI ↗</a>).
+            </p>
+            <div class="tags"><span>#Python</span><span>#ExplainableAI</span><span>#Malware</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Published Software</span>
+              <a href="https://marketplace.visualstudio.com/items?itemName=SudarshanGautam.epana-studio" target="_blank" rel="noopener noreferrer">Marketplace ↗</a>
+            </div>
+            <h3>ePana Studio &amp; OfflineDoc Studio</h3>
+            <p>
+              Privacy-first, 100% local tools: <a href="https://github.com/sudarshan-gautam/epana-studio" target="_blank" rel="noopener noreferrer">ePana Studio</a> for VS Code
+              and <a href="https://github.com/sudarshan-gautam/offlinedoc-studio" target="_blank" rel="noopener noreferrer">OfflineDoc Studio</a> for macOS.
+            </p>
+            <div class="tags"><span>#TypeScript</span><span>#macOS</span><span>#PrivacyFirst</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 04 · Career History</span>
+          <h2>Professional Experience</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">Aug 2019 – 2022 · Kathmandu, Nepal</span>
+            </div>
+            <h3>Owner &amp; Developer — Yushan Media PVT. LTD.</h3>
+            <ul class="clean-list">
+              <li>Built and secured enterprise WordPress platform</li>
+              <li>Implemented comprehensive data protection measures</li>
+              <li>Developed secure access control systems</li>
+              <li>Managed backup and disaster recovery protocols</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">2016 – 2019 · Kathmandu, Nepal</span>
+            </div>
+            <h3>Chief Marketing Officer — Auto Parts PVT. LTD.</h3>
+            <ul class="clean-list">
+              <li>Developed secure customer database systems</li>
+              <li>Implemented protected marketing platforms</li>
+              <li>Managed secure communication channels</li>
+              <li>Ensured data privacy compliance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
     <section id="education" class="section">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">// 05 · Academic Background</span>
-          <h2>Education &amp; Credentials</h2>
+          <h2>Education</h2>
+        </div>
+
+        <div class="card">
+          <div class="edu-head">
+            <div>
+              <h3>BSc (Hons) Computer Science — Cyber Security Pathway</h3>
+              <p class="muted">St Mary's University, London, United Kingdom</p>
+            </div>
+            <span class="year">2022 – 2026</span>
+          </div>
+          <p class="muted" style="margin-top: 14px;"><strong>Key Modules:</strong></p>
+          <div class="pill-wrap">
+            <span>Network Security and Cryptography</span>
+            <span>Computer Systems and Networks</span>
+            <span>Data Structures and Algorithms</span>
+            <span>Web Security and Development</span>
+            <span>Artificial Intelligence Security</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training & Certifications -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 06 · Credentials</span>
+          <h2>Training &amp; Certifications</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card cert-card">
+            <h3>Google Cyber Security Certificate</h3>
+            <p>Hands-on training covering Linux, MySQL, and Python security automation labs.</p>
+          </article>
+          <article class="card cert-card">
+            <h3>Microsoft Certified: Azure Security Engineer Associate (AZ-500)</h3>
+            <p>Implementing security controls, posture management, identity, access, and threat protection in Azure.</p>
+          </article>
+          <article class="card cert-card">
+            <h3>CompTIA Security+ (SY0-601)</h3>
+            <p>Threats, attacks, vulnerabilities, security architecture, incident response, and GRC.</p>
+          </article>
+          <article class="card cert-card">
+            <h3>CompTIA CySA+ (CS0-002) &amp; CASP+ (CAS-002)</h3>
+            <p>Cybersecurity architecture, threat intelligence, threat hunting, incident response, and digital forensics.</p>
+          </article>
+          <article class="card cert-card">
+            <h3>CompTIA Network+ (N10-008) &amp; Linux+ (LPI-101)</h3>
+            <p>Networking fundamentals, security protocols, and Linux system administration &amp; hardening.</p>
+          </article>
+          <article class="card cert-card">
+            <h3>CompTIA A+ (EX0-005)</h3>
+            <p>Hardware and software fundamentals, troubleshooting, and operational support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Speaking & Publications -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 07 · Writing &amp; Talks</span>
+          <h2>Speaking Engagements &amp; Publications</h2>
         </div>
 
         <div class="timeline">
           <div class="timeline-item">
             <div>
-              <h3>BA / BSc (Hons) Computer Science (Cyber Security)</h3>
-              <p class="muted">St Mary's University, Twickenham · London, United Kingdom</p>
+              <h3>"The Importance of Risk Analysis in SMBs"</h3>
+              <p class="muted">Presented at Local Cybersecurity Meetup</p>
             </div>
-            <span class="year">2022 – Present</span>
+            <span class="year">Talk</span>
           </div>
           <div class="timeline-item">
             <div>
-              <h3>Published Extension Author — SudarshanGautam</h3>
-              <p class="muted">Visual Studio Marketplace &amp; Open VSX Registry</p>
+              <h3>"5 Steps to a More Secure WordPress Site"</h3>
+              <p class="muted">Guest Post on Security Blog</p>
             </div>
-            <span class="year">2026</span>
+            <span class="year">Article</span>
           </div>
           <div class="timeline-item">
             <div>
-              <h3>Full Academic Transcripts &amp; Certificates</h3>
-              <p class="muted">Available privately upon supervisor or admissions request</p>
+              <h3>"Analyzing Phishing Attack Vectors in Remote Work Environments"</h3>
+              <p class="muted">Research Paper</p>
             </div>
-            <button id="requestCvInline" class="btn btn-outline-sm" type="button">Request Access</button>
+            <span class="year">Paper</span>
           </div>
         </div>
       </div>
@@ -252,20 +364,23 @@
     <!-- Contact -->
     <section id="contact" class="section section-alt">
       <div class="container contact-box">
-        <span class="section-kicker">// 06 · Academic &amp; Research Inquiries</span>
+        <span class="section-kicker">// 08 · Contact</span>
         <h2>Get in Touch</h2>
         <p class="section-desc">
-          I am actively seeking <strong>MRes / PhD supervision</strong> in Cyber Security, Explainable AI,
-          and Privacy-Preserving Systems. Professors and research groups are warmly welcome to reach out.
+          Based in <strong>London, United Kingdom</strong>. Reach out for cybersecurity projects,
+          research collaborations, or to request a private copy of my CV.
         </p>
         <div class="contact-links">
-          <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=MRes%20%2F%20PhD%20Candidate%20Inquiry%20%E2%80%94%20Sudarshan%20Gautam">
+          <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=Portfolio%20Inquiry%20%E2%80%94%20Sudarshan%20Gautam">
             Email: sudorsun@gmail.com
           </a>
           <a class="btn btn-outline" href="https://github.com/sudarshan-gautam" target="_blank" rel="noopener noreferrer">
             GitHub ↗
           </a>
-          <button id="copyEmailBtn" class="btn btn-ghost" type="button">Copy Email</button>
+          <button id="requestCvContact" class="btn btn-ghost" type="button">
+            🔒 Request CV (Private)
+          </button>
+          <button id="copyEmailBtn" class="btn btn-outline" type="button">Copy Email</button>
         </div>
         <p id="copyStatus" class="copy-status" aria-live="polite"></p>
       </div>
@@ -274,7 +389,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Sudarshan Gautam</span>
+      <span>© 2026 Sudarshan Gautam · London, United Kingdom</span>
       <span>Built for privacy &amp; speed · Hosted on Cloudflare Pages</span>
     </div>
   </footer>
@@ -283,20 +398,20 @@
   <dialog id="cvDialog" closedby="any" aria-labelledby="cvDialogTitle">
     <div class="dialog-card">
       <div class="dialog-head">
-        <h2 id="cvDialogTitle">Request Academic CV &amp; Transcripts</h2>
+        <h2 id="cvDialogTitle">Request CV &amp; Academic Documents</h2>
         <form method="dialog">
           <button class="dialog-close" aria-label="Close dialog" value="close">×</button>
         </form>
       </div>
       <p class="dialog-body">
-        To protect personal contact details (phone number, address, and official identity documents) from automated scraping,
-        my full CV and university transcripts are not hosted as a public download.
+        To protect personal contact details (phone number, address, and official documents) from automated scraping,
+        my full CV is not hosted as a public download.
       </p>
       <p class="dialog-body">
-        Prospective <strong>MRes / PhD supervisors</strong> and academic reviewers can request a direct copy via email with one click:
+        You can request a direct copy via email in one click:
       </p>
       <div class="dialog-actions">
-        <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=CV%20%26%20Academic%20Transcript%20Request%20%E2%80%94%20Sudarshan%20Gautam&body=Hello%20Sudarshan%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20academic%20CV%20for%20MRes%2FPhD%20consideration.%0A%0ABest%20regards%2C">
+        <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=CV%20Request%20%E2%80%94%20Sudarshan%20Gautam&body=Hello%20Sudarshan%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20CV.%0A%0ABest%20regards%2C">
           Send Email Request ↗
         </a>
         <form method="dialog">
