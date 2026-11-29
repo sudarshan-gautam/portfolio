@@ -104,18 +104,9 @@
   // 5. Full-Page Starlight Gold Waves, Spider-Web & Crawling Spider Canvas
   const canvas = document.getElementById('spiderCanvas');
   const ctx = canvas.getContext('2d');
-  const motionBtn = document.getElementById('motionToggle');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let paused = reduceMotion;
+  const paused = reduceMotion;
   let rafId = null;
-
-  motionBtn.textContent = paused ? 'Play web' : 'Pause web';
-  motionBtn.addEventListener('click', () => {
-    paused = !paused;
-    motionBtn.textContent = paused ? 'Play web' : 'Pause web';
-    if (!paused) loop();
-    else if (rafId) cancelAnimationFrame(rafId);
-  });
 
   let width = 0;
   let height = 0;
