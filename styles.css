@@ -249,6 +249,7 @@ a:hover {
   height: 132px;
   margin: 0 auto 20px;
   border-radius: 50%;
+  overflow: hidden;
   padding: 4px;
   background: linear-gradient(135deg, #f3dfb9, #c59b52);
   box-shadow: 0 0 32px rgba(229, 201, 155, 0.35);
