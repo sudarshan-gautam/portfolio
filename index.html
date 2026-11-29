@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch (_) {}
+  </script>
+  <title>Sudarshan Gautam — Cyber Security &amp; AI Research Portfolio</title>
+  <meta name="description" content="Sudarshan Gautam — Computer Science (Cyber Security) graduate and aspiring MRes / PhD researcher in Explainable AI, Malware Detection, and Privacy-Preserving Systems." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Sudarshan Gautam home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">~/sudarshan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#software">Software</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color scheme" title="Toggle theme (System / Light / Dark)">
+          <span class="theme-label">Theme</span>
+        </button>
+        <button id="requestCvNav" class="btn btn-gold-sm" type="button">Request CV</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero with Starlight Gold Web & Crawling Spider Canvas -->
+    <section class="hero">
+      <canvas id="spiderCanvas" class="spider-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <button id="motionToggle" class="motion-btn" type="button">Pause web</button>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Open to MRes / PhD Supervision · 2026/27</span>
+        </div>
+
+        <p class="whoami"><code>$ whoami</code></p>
+        <h1>Sudarshan Gautam</h1>
+        <p class="subtitle">
+          Computer Science (Cyber Security) · Aspiring <strong>MRes / PhD Researcher</strong>
+        </p>
+        <p class="lead">
+          I research explainable machine learning for malware detection, histopathology XAI benchmarks,
+          and privacy-first local software. Seeking MRes or PhD supervision in
+          <strong>adversarial ML</strong>, <strong>security &amp; privacy</strong>, and <strong>trustworthy AI</strong>.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="https://github.com/sudarshan-gautam" target="_blank" rel="noopener noreferrer">
+            GitHub Profile ↗
+          </a>
+          <a class="btn btn-outline" href="#contact">Contact Supervisor Inquiry</a>
+          <button id="requestCvHero" class="btn btn-ghost" type="button">
+            🔒 Request CV (Private)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 01 · Research Focus</span>
+          <h2>Research Interests</h2>
+          <p class="section-desc">Core areas I aim to investigate during MRes / PhD study.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-tag">Security × ML</div>
+            <h3>Explainable &amp; Reliable Malware Detection</h3>
+            <p>Designing interpretable static and behavioral malware classifiers (e.g., EMBER2024 PDF subsets) with calibrated confidence and resilience against evasion.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Trustworthy AI</div>
+            <h3>Explainable AI (XAI) Benchmarking</h3>
+            <p>Evaluating saliency and attribution faithfulness in high-stakes domains, including medical histopathology benchmarks with pre-computed XAI annotations.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Privacy Engineering</div>
+            <h3>Local-First &amp; Privacy-Preserving Systems</h3>
+            <p>Replacing cloud-dependent document and security workflows with zero-telemetry, on-device computation that keeps sensitive user data local.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Threat Defense</div>
+            <h3>SOC Automation &amp; Threat Intelligence</h3>
+            <p>Bridging SIEM telemetry, SOAR playbooks, and LLM-assisted triage to reduce analyst fatigue while preserving auditability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Engineering Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 02 · Selected Research &amp; Engineering</span>
+          <h2>Academic &amp; Security Projects</h2>
+          <p class="section-desc">Reproducible repositories, dissertation work, and security lab implementations.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge-gold">Dissertation</span>
+              <a href="https://github.com/sudarshan-gautam/XMalDetect" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+            <h3>XMalDetect</h3>
+            <p>Explainable and reliable malware detection system using the EMBER2024 PDF subset, focusing on transparent feature attribution and confidence calibration.</p>
+            <div class="tags"><span>#Python</span><span>#XAI</span><span>#Malware</span></div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge-gold">Dataset / XAI</span>
+              <a href="https://github.com/sudarshan-gautam/brca-xai" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+            </div>
+            <h3>BRCA-XAI</h3>
+            <p>Breast cancer histopathology benchmark dataset with pre-computed XAI saliency annotations for reproducible explainability evaluation.</p>
+            <div class="tags"><span>#DeepLearning</span><span>#Saliency</span><span>#Benchmark</span></div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="badge-gold">Security Labs</span>
+              <a href="https://github.com/sudarshan-gautam" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+            <h3>SOC, SIEM &amp; XDR Series</h3>
+            <p>Hands-on defensive engineering labs spanning SIEM log correlation, SOAR automation, threat intelligence enrichment, and AI-assisted SOC triage.</p>
+            <div class="tags"><span>#SIEM</span><span>#SOAR</span><span>#XDR</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Published Software & Tools -->
+    <section id="software" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 03 · Published Software</span>
+          <h2>Tools &amp; Extensions</h2>
+          <p class="section-desc">Privacy-first developer and desktop software built and maintained independently.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">VS Code Marketplace</span>
+              <a href="https://marketplace.visualstudio.com/items?itemName=SudarshanGautam.epana-studio" target="_blank" rel="noopener noreferrer">Marketplace ↗</a>
+            </div>
+            <h3>ePana Studio</h3>
+            <p>100% local, zero-telemetry VS Code extension for viewing and annotating PDFs, Word (DOCX), Excel/CSV, Markdown, and multi-viewport HTML.</p>
+            <div class="tags"><span>#TypeScript</span><span>#VSCode</span><span>#PDF.js</span></div>
+          </article>
+
+          <article class="card">
+            <div class="project-top">
+              <span class="badge-gold">macOS Native App</span>
+              <a href="https://github.com/sudarshan-gautam/offlinedoc-studio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+            <h3>OfflineDoc Studio</h3>
+            <p>Offline macOS utility combining PDF compression (target KB), on-device Apple Vision background removal, high-DPI PDF-to-image, and Office-to-PDF.</p>
+            <div class="tags"><span>#macOS</span><span>#Objective-C</span><span>#Electron</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 04 · Technical Stack</span>
+          <h2>Skills &amp; Methodology</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Security &amp; Defense</h3>
+            <div class="pill-wrap">
+              <span>Malware Analysis</span><span>Network Security</span><span>SIEM / SOAR</span>
+              <span>Threat Intelligence</span><span>OWASP Top 10</span><span>Digital Forensics</span>
+              <span>Privacy Engineering</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>AI, Programming &amp; Research</h3>
+            <div class="pill-wrap">
+              <span>Python</span><span>TypeScript / JS</span><span>C / Objective-C</span>
+              <span>Explainable AI (XAI)</span><span>PyTorch / scikit-learn</span><span>Experimental Design</span>
+              <span>Academic Writing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Background -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">// 05 · Academic Background</span>
+          <h2>Education &amp; Credentials</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div>
+              <h3>BA / BSc (Hons) Computer Science (Cyber Security)</h3>
+              <p class="muted">St Mary's University, Twickenham · London, United Kingdom</p>
+            </div>
+            <span class="year">2022 – Present</span>
+          </div>
+          <div class="timeline-item">
+            <div>
+              <h3>Published Extension Author — SudarshanGautam</h3>
+              <p class="muted">Visual Studio Marketplace &amp; Open VSX Registry</p>
+            </div>
+            <span class="year">2026</span>
+          </div>
+          <div class="timeline-item">
+            <div>
+              <h3>Full Academic Transcripts &amp; Certificates</h3>
+              <p class="muted">Available privately upon supervisor or admissions request</p>
+            </div>
+            <button id="requestCvInline" class="btn btn-outline-sm" type="button">Request Access</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <span class="section-kicker">// 06 · Supervision &amp; Collaboration</span>
+        <h2>Get in Touch</h2>
+        <p class="section-desc">
+          Prospective MRes / PhD supervisors and research collaborators — I welcome discussions on
+          research proposals, publications, and academic opportunities.
+        </p>
+        <div class="contact-links">
+          <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=MRes%20%2F%20PhD%20Supervision%20%E2%80%94%20Sudarshan%20Gautam">
+            Email: sudorsun@gmail.com
+          </a>
+          <a class="btn btn-outline" href="https://github.com/sudarshan-gautam" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+          <button id="copyEmailBtn" class="btn btn-ghost" type="button">Copy Email</button>
+        </div>
+        <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sudarshan Gautam</span>
+      <span>Built for privacy &amp; speed · Hosted on Cloudflare Pages</span>
+    </div>
+  </footer>
+
+  <!-- Privacy-First CV Request Dialog (Native <dialog> per modern-web-guidance) -->
+  <dialog id="cvDialog" closedby="any" aria-labelledby="cvDialogTitle">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <h2 id="cvDialogTitle">Request Academic CV &amp; Transcripts</h2>
+        <form method="dialog">
+          <button class="dialog-close" aria-label="Close dialog" value="close">×</button>
+        </form>
+      </div>
+      <p class="dialog-body">
+        To protect personal contact details (phone number, address, and official identity documents) from automated scraping,
+        my full CV and university transcripts are not hosted as a public download.
+      </p>
+      <p class="dialog-body">
+        Prospective <strong>MRes / PhD supervisors</strong> and academic reviewers can request a direct copy via email with one click:
+      </p>
+      <div class="dialog-actions">
+        <a class="btn btn-gold" href="mailto:sudorsun@gmail.com?subject=CV%20%26%20Academic%20Transcript%20Request%20%E2%80%94%20Sudarshan%20Gautam&body=Hello%20Sudarshan%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20academic%20CV%20for%20MRes%2FPhD%20consideration.%0A%0ABest%20regards%2C">
+          Send Email Request ↗
+        </a>
+        <form method="dialog">
+          <button class="btn btn-outline" value="cancel" autofocus>Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
