@@ -383,28 +383,46 @@ a:hover {
   margin-bottom: 10px;
 }
 
-.strength-svg {
-  width: 100%;
-  height: auto;
-  display: block;
+.module-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
 }
 
-.chart-grid {
-  stroke: var(--border);
-  stroke-dasharray: 4 4;
-  stroke-width: 1;
+.module-bar-row {
+  display: grid;
+  grid-template-columns: minmax(200px, 1.1fr) 1.4fr;
+  align-items: center;
+  gap: 16px;
 }
 
-.chart-dot {
-  fill: var(--gold-strong);
-  stroke: var(--bg);
-  stroke-width: 2;
+.module-name {
+  font-size: 13.5px;
+  color: var(--text);
+  font-weight: 500;
 }
 
-.chart-label {
-  fill: var(--muted);
-  font-size: 11px;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+.bar-track {
+  height: 9px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c59b52, #f3dfb9);
+  box-shadow: 0 0 12px rgba(229, 201, 155, 0.35);
+}
+
+@media (max-width: 720px) {
+  .module-bar-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
 }
 
 .profile-link {
